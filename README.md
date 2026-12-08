@@ -27,7 +27,7 @@ Add the dependency to `mach.toml`:
 ```toml
 [dep.yaml]
 git = "https://github.com/briar-systems/mach-yaml"
-ref = "branch/dev"
+version = "^0.1.0"
 ```
 
 Then read a document and release it:
